@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="ZoomTec Alarmes – Sistemas de segurança eletrônica: CFTV, controle de acesso, alarmes e suporte técnico especializado."/>
+  <title>ZoomTec Alarmes | Sistemas de Segurança</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<!-- ══════════════════════════════
+     TOPBAR
+══════════════════════════════ -->
+<div class="topbar">
+  <div class="topbar-inner">
+    <span>
+      <svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 0 1 2-2h3.28a1 1 0 0 1 .948.684l1.498 4.493a1 1 0 0 1-.502 1.21l-2.257 1.13a11.042 11.042 0 0 0 5.516 5.516l1.13-2.257a1 1 0 0 1 1.21-.502l4.493 1.498A1 1 0 0 1 21 17.72V19a2 2 0 0 1-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+      <a href="tel:03133225900">(31) 3322-5900</a>
+      <span class="sep">|</span>
+      <a href="tel:03133225901">(31) 3322-5901</a>
+    </span>
+    <span>
+      <svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 0 0 2.22 0L21 8M5 19h14a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2z"/></svg>
+      <a href="mailto:contato@zoomtec.com.br">contato@zoomtec.com.br</a>
+    </span>
+  </div>
+</div>
+
+<!-- ══════════════════════════════
+     NAV
+══════════════════════════════ -->
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#home" class="nav-logo">
+      <div class="nav-logo-badge">Z</div>
+      <div>
+        <span class="nav-logo-name">ZoomTec</span>
+        <span class="nav-logo-sub">Alarmes &amp; Segurança</span>
+      </div>
+    </a>
+
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#home"     data-s="home"     class="active">Home</a></li>
+      <li><a href="#servicos" data-s="servicos"            >Serviços</a></li>
+      <li><a href="#sobre"    data-s="sobre"               >Quem Somos</a></li>
+      <li><a href="#clientes" data-s="clientes"            >Clientes</a></li>
+      <li><a href="#contato"  data-s="contato"             >Fale Conosco</a></li>
+    </ul>
+
+    <a href="#contato" class="btn-red nav-cta">Solicitar Orçamento</a>
+
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#home">Home</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#sobre">Quem Somos</a>
+    <a href="#clientes">Clientes</a>
+    <a href="#contato">Fale Conosco</a>
+  </div>
+</nav>
+
+<!-- ══════════════════════════════
+     HERO
+══════════════════════════════ -->
+<section id="home" class="hero">
+  <!-- Grid de câmera/scan animado -->
+  <div class="hero-grid"></div>
+  <!-- Linha de scan animada -->
+  <div class="scan-line"></div>
+
+  <div class="hero-content reveal">
+    <div class="hero-badge">
+      <span class="badge-dot"></span>
+      Sistema de Segurança Ativo
+    </div>
+    <h1>
+      Protegemos o que<br>
+      <em>mais importa</em><br>
+      para você.
+    </h1>
+    <p>Soluções completas em segurança eletrônica: CFTV, controle de acesso, alarmes e suporte técnico especializado. Mais de 20 anos protegendo empresas e patrimônios.</p>
+    <div class="hero-actions">
+      <a href="#contato" class="btn-red">Solicitar Orçamento</a>
+      <a href="#servicos" class="btn-ghost">Ver Serviços
+        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+      </a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat">
+        <strong>+20</strong>
+        <span>Anos de mercado</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat">
+        <strong>+500</strong>
+        <span>Projetos entregues</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat">
+        <strong>24h</strong>
+        <span>Suporte técnico</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Câmera decorativa SVG -->
+  <div class="hero-deco reveal" style="animation-delay:.3s">
+    <div class="cam-card">
+      <div class="cam-screen">
+        <div class="cam-hud">
+          <span class="hud-rec">● REC</span>
+          <span class="hud-time" id="hud-time">00:00:00</span>
+        </div>
+        <div class="cam-img">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&q=80&auto=format&fit=crop" alt="CFTV"/>
+        </div>
+        <div class="cam-overlay"></div>
+        <div class="cam-corners">
+          <span class="cc tl"></span><span class="cc tr"></span>
+          <span class="cc bl"></span><span class="cc br"></span>
+        </div>
+      </div>
+      <div class="cam-footer">
+        <span>CAM-01 / ÁREA MONITORADA</span>
+        <span class="cam-status">ONLINE</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════
+     NÚMEROS / TRUST BAR
+══════════════════════════════ -->
+<div class="trust-bar reveal">
+  <div class="trust-inner">
+    <div class="trust-item">
+      <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0 1 12 2.944a11.955 11.955 0 0 1-8.618 3.04A12.02 12.02 0 0 0 3 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+      Projetos Turn-Key
+    </div>
+    <div class="trust-sep"></div>
+    <div class="trust-item">
+      <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10l4.553-2.069A1 1 0 0 1 21 8.82v6.36a1 1 0 0 1-1.447.894L15 14M5 18h8a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2z"/></svg>
+      CFTV &amp; Videovigilância
+    </div>
+    <div class="trust-sep"></div>
+    <div class="trust-item">
+      <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 0 0 2-2v-6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2zm10-10V7a4 4 0 0 0-8 0v4h8z"/></svg>
+      Controle de Acesso
+    </div>
+    <div class="trust-sep"></div>
+    <div class="trust-item">
+      <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0zm-5 0a4 4 0 1 1-8 0 4 4 0 0 1 8 0z"/></svg>
+      Suporte 24h
+    </div>
+    <div class="trust-sep"></div>
+    <div class="trust-item">
+      <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+      Alarmes de Intrusão
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════
+     SERVIÇOS
+══════════════════════════════ -->
+<section id="servicos" class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="section-tag">O que fazemos</p>
+      <h2>Nossas <em>Soluções</em></h2>
+      <p class="section-sub">Tecnologia de ponta aplicada à segurança eletrônica, com equipe especializada e projetos sob medida para cada cliente.</p>
+    </div>
+
+    <div class="serv-grid">
+
+      <div class="serv-card reveal" style="animation-delay:.05s">
+        <div class="serv-num">01</div>
+        <div class="serv-icon">
+          <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10l4.553-2.069A1 1 0 0 1 21 8.82v6.36a1 1 0 0 1-1.447.894L15 14M5 18h8a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2z"/></svg>
+        </div>
+        <h3>Sistemas de Vídeo Vigilância</h3>
+        <p>Soluções confiáveis que propiciam diminuição de perdas, controle de riscos, redução de acidentes e controle de processos com tecnologia CFTV de última geração.</p>
+        <a href="https://zoomtec.com.br/servicos-sistemas-de-video-vigilancia.php" target="_blank" class="serv-link">Saiba mais <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg></a>
+      </div>
+
+      <div class="serv-card reveal" style="animation-delay:.1s">
+        <div class="serv-num">02</div>
+        <div class="serv-icon">
+          <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 0 0 2-2v-6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2zm10-10V7a4 4 0 0 0-8 0v4h8z"/></svg>
+        </div>
+        <h3>Controle de Acesso</h3>
+        <p>Soluções eficazes para restrição de acesso de pessoas e veículos, proporcionando aumento de segurança, controle e conforto operacional.</p>
+        <a href="https://zoomtec.com.br/servicos-sistemas-de-controle-de-acesso.php" target="_blank" class="serv-link">Saiba mais <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg></a>
+      </div>
+
+      <div class="serv-card reveal" style="animation-delay:.15s">
+        <div class="serv-num">03</div>
+        <div class="serv-icon">
+          <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0 1 18 14.158V11a6.002 6.002 0 0 0-4-5.659V5a2 2 0 1 0-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 1 1-6 0v-1m6 0H9"/></svg>
+        </div>
+        <h3>Alarmes de Intrusão</h3>
+        <p>Soluções eficazes de alarmes de intrusão, detecção e sinalização de incêndio, imprescindíveis para segurança de pessoas e preservação de patrimônio.</p>
+        <a href="https://zoomtec.com.br/servicos-alarmes-de-intrusao.php" target="_blank" class="serv-link">Saiba mais <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg></a>
+      </div>
+
+      <div class="serv-card reveal" style="animation-delay:.2s">
+        <div class="serv-num">04</div>
+        <div class="serv-icon">
+          <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 0 0 2.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 0 0 1.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 0 0-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 0 0-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 0 0-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 0 0-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 0 0 1.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><circle cx="12" cy="12" r="3"/></svg>
+        </div>
+        <h3>Manutenção e Suporte Técnico</h3>
+        <p>Equipe altamente especializada em manutenção e suporte técnico, disponível para atender qualquer contingência operacional com agilidade e eficiência.</p>
+        <a href="https://zoomtec.com.br/servicos-manutencao-e-suporte-tecnico.php" target="_blank" class="serv-link">Saiba mais <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg></a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════
+     SOBRE
+══════════════════════════════ -->
+<section id="sobre" class="section sobre-section">
+  <div class="container">
+    <div class="sobre-grid">
+      <div class="sobre-img-col reveal">
+        <div class="sobre-img-frame">
+          <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=600&q=80&auto=format&fit=crop" alt="Equipe ZoomTec"/>
+          <div class="sobre-badge">
+            <strong>+20</strong>
+            <span>anos de<br>experiência</span>
+          </div>
+        </div>
+      </div>
+      <div class="sobre-text reveal" style="animation-delay:.15s">
+        <p class="section-tag">Quem somos</p>
+        <h2>Tecnologia e<br><em>expertise</em> em<br>segurança eletrônica</h2>
+        <p>A ZoomTec é uma empresa que atua no setor de segurança eletrônica, modernizando-se tecnicamente a cada ano para atender as constantes mudanças no mercado nacional e internacional.</p>
+        <p>Contamos com engenheiros e técnicos altamente qualificados, responsáveis pelo desenvolvimento e implantação de projetos em <strong>"TURN-KEY"</strong>, além de prestarmos serviços de consultoria técnica e correlatos.</p>
+        <ul class="sobre-list">
+          <li>
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+            Projetos completos de segurança eletrônica
+          </li>
+          <li>
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+            Equipe de engenheiros especializados
+          </li>
+          <li>
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+            Consultoria técnica e implantação Turn-Key
+          </li>
+          <li>
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+            Atendimento a nível nacional e internacional
+          </li>
+        </ul>
+        <a href="https://zoomtec.com.br/a-kraftec-alarmes.php" target="_blank" class="btn-red">Conhecer a ZoomTec</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════
+     CLIENTES
+══════════════════════════════ -->
+<section id="clientes" class="section clientes-section">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="section-tag">Confiança comprovada</p>
+      <h2>Nossos <em>Clientes</em></h2>
+      <p class="section-sub">Grandes empresas confiam na ZoomTec para proteger seus ativos e operações.</p>
+    </div>
+    <div class="clientes-grid reveal">
+      <div class="cliente-card">
+        <img src="https://zoomtec.com.br/assets/img/clientes/carrefour.png" alt="Carrefour"/>
+      </div>
+      <div class="cliente-card">
+        <img src="https://zoomtec.com.br/assets/img/clientes/eurofarma.jpg" alt="Eurofarma"/>
+      </div>
+      <div class="cliente-card">
+        <img src="https://zoomtec.com.br/assets/img/clientes/logistica.png" alt="Logistica"/>
+      </div>
+      <div class="cliente-card">
+        <img src="https://zoomtec.com.br/assets/img/clientes/luft.png" alt="Luft"/>
+      </div>
+      <div class="cliente-card">
+        <img src="https://zoomtec.com.br/assets/img/clientes/walmart.png" alt="Walmart"/>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════
+     CONTATO
+══════════════════════════════ -->
+<section id="contato" class="section contato-section">
+  <div class="container">
+    <div class="contato-grid">
+
+      <div class="contato-info reveal">
+        <p class="section-tag">Entre em contato</p>
+        <h2>Vamos proteger<br>seu <em>negócio</em>?</h2>
+        <p>Preencha o formulário e nossa equipe entrará em contato em breve com a melhor solução para você.</p>
+
+        <div class="info-items">
+          <div class="info-item">
+            <div class="info-icon">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 0 1 2-2h3.28a1 1 0 0 1 .948.684l1.498 4.493a1 1 0 0 1-.502 1.21l-2.257 1.13a11.042 11.042 0 0 0 5.516 5.516l1.13-2.257a1 1 0 0 1 1.21-.502l4.493 1.498A1 1 0 0 1 21 17.72V19a2 2 0 0 1-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            </div>
+            <div>
+              <strong>Telefones</strong>
+              <span><a href="tel:03133225900">(31) 3322-5900</a> / <a href="tel:03133225901">(31) 3322-5901</a></span>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 0 0 2.22 0L21 8M5 19h14a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2z"/></svg>
+            </div>
+            <div>
+              <strong>E-mail</strong>
+              <span><a href="mailto:contato@zoomtec.com.br">contato@zoomtec.com.br</a></span>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 0 1-2.827 0l-4.244-4.243a8 8 0 1 1 11.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 1 1-6 0 3 3 0 0 1 6 0z"/></svg>
+            </div>
+            <div>
+              <strong>Endereço</strong>
+              <span><a href="#" target="_blank">Av. do Contorno, 1450 – Belo Horizonte / MG</a></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contato-form-wrap reveal" style="animation-delay:.15s">
+        <form class="contato-form" id="form" action="#" method="post">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Nome *</label>
+              <input type="text" name="nome" placeholder="Seu nome completo" required/>
+            </div>
+            <div class="form-group">
+              <label>Empresa</label>
+              <input type="text" name="empresa" placeholder="Nome da empresa"/>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>E-mail *</label>
+              <input type="email" name="email" placeholder="seu@email.com" required/>
+            </div>
+            <div class="form-group">
+              <label>Telefone *</label>
+              <input type="tel" name="telefone" placeholder="(11) 99999-9999" required/>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Serviço de interesse</label>
+            <select name="servico">
+              <option value="">Selecione um serviço</option>
+              <option>Videovigilância / CFTV</option>
+              <option>Controle de Acesso</option>
+              <option>Alarmes de Intrusão</option>
+              <option>Manutenção e Suporte Técnico</option>
+              <option>Consultoria em Segurança</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Mensagem</label>
+            <textarea name="mensagem" rows="4" placeholder="Descreva sua necessidade..."></textarea>
+          </div>
+          <button type="submit" class="btn-red btn-full">
+            Enviar Solicitação
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/></svg>
+          </button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════
+     FOOTER
+══════════════════════════════ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <div class="nav-logo-badge">Z</div>
+          <div>
+            <span class="nav-logo-name">ZoomTec</span>
+            <span class="nav-logo-sub">Alarmes &amp; Segurança</span>
+          </div>
+        </div>
+        <p>Soluções completas em segurança eletrônica há mais de 20 anos. Protegemos pessoas, patrimônios e processos.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Links Rápidos</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#sobre">Quem Somos</a></li>
+          <li><a href="#clientes">Clientes</a></li>
+          <li><a href="#contato">Fale Conosco</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Serviços</h4>
+        <ul>
+          <li><a href="https://zoomtec.com.br/servicos-sistemas-de-video-vigilancia.php">Vídeo Vigilância</a></li>
+          <li><a href="https://zoomtec.com.br/servicos-sistemas-de-controle-de-acesso.php">Controle de Acesso</a></li>
+          <li><a href="https://zoomtec.com.br/servicos-alarmes-de-intrusao.php">Alarmes de Intrusão</a></li>
+          <li><a href="https://zoomtec.com.br/servicos-manutencao-e-suporte-tecnico.php">Suporte Técnico</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contato</h4>
+        <p><a href="tel:03133225900">(31) 3322-5900</a></p>
+        <p><a href="tel:03133225901">(31) 3322-5901</a></p>
+        <p><a href="mailto:contato@zoomtec.com.br">contato@zoomtec.com.br</a></p>
+        <p><a href="#" target="_blank">Av. do Contorno, 1450<br>Belo Horizonte – MG</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 ZoomTec Alarmes. Todos os direitos reservados.</p>
+      <p>Desenvolvido com ❤ em Belo Horizonte</p>
+    </div>
+  </div>
+</footer>
+
+<!-- FAB WhatsApp -->
+<a href="https://wa.me/5531998876543?text=Olá! Gostaria de solicitar um orçamento." target="_blank" class="fab-wa" aria-label="WhatsApp">
+  <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M20.52 3.48A11.93 11.93 0 0 0 12 0C5.37 0 0 5.37 0 12c0 2.11.55 4.17 1.6 5.98L0 24l6.18-1.62A11.94 11.94 0 0 0 12 24c6.63 0 12-5.37 12-12 0-3.2-1.25-6.21-3.48-8.52zm-8.52 18.4a9.9 9.9 0 0 1-5.04-1.37l-.36-.21-3.72.98.99-3.63-.24-.37A9.88 9.88 0 0 1 2.1 12 9.9 9.9 0 0 1 12 2.1c2.65 0 5.14 1.03 7.01 2.9a9.86 9.86 0 0 1 2.89 7c0 5.46-4.44 9.9-9.9 9.88zm5.43-7.43c-.3-.15-1.77-.87-2.04-.97s-.47-.15-.67.15-.77.97-.94 1.17-.35.22-.64.07a8.15 8.15 0 0 1-2.39-1.47 8.97 8.97 0 0 1-1.65-2.06c-.17-.3 0-.46.13-.6.12-.13.3-.34.44-.51.15-.17.2-.3.3-.5s.05-.38-.02-.53c-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.38S6 9.13 6 10.33s.84 2.46.96 2.63c.12.17 1.65 2.52 4 3.53.56.24 1 .39 1.34.5.56.18 1.07.15 1.48.09.45-.07 1.38-.56 1.57-1.1.2-.54.2-1 .14-1.1-.05-.09-.23-.15-.5-.3z"/></svg>
+</a>
+
+<script src="js/main.js"></script>
+</body>
+</html>
